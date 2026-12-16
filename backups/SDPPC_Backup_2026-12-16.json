@@ -1,6 +1,6 @@
 {
   "backup_date": "2026-12-16",
-  "backup_timestamp": "2026-12-16T00:48:48.267182+00:00",
+  "backup_timestamp": "2026-12-16T15:41:24.308266+00:00",
   "inventory_count": 174,
   "users_count": 10,
   "data": {
@@ -542,12 +542,12 @@
     "toolLog": [],
     "paintLog": [],
     "sessions": {
-      "sess_1797358951157_91uwq": {
+      "sess_1797426193465_7e7y3": {
         "userId": "user_1775682831969",
-        "lastSeen": "2026-12-16T00:48:00.970Z",
+        "lastSeen": "2026-12-16T15:40:44.035Z",
         "userName": "Alonso Gastelum",
         "userRole": "manager",
-        "loginTime": "2026-12-15T21:57:01.602Z"
+        "loginTime": "2026-12-16T13:03:14.205Z"
       }
     },
     "settings": {
@@ -4698,6 +4698,38 @@
     "supplyLog": [],
     "activityLog": [
       {
+        "ts": "2026-12-16T13:41:04.492Z",
+        "action": "request",
+        "detail": "Request req_1796947365399 updated to \"order_placed\"",
+        "userId": "user_1775682831969",
+        "userName": "Alonso Gastelum",
+        "userRole": "manager"
+      },
+      {
+        "ts": "2026-12-16T13:29:38.377Z",
+        "action": "request",
+        "detail": "Request req_1796826209652 updated to \"completed\"",
+        "userId": "user_1775682831969",
+        "userName": "Alonso Gastelum",
+        "userRole": "manager"
+      },
+      {
+        "ts": "2026-12-16T13:04:12.378Z",
+        "action": "request",
+        "detail": "Request req_1797358896543 \u2014 item \"SUPER PAINT ACRYLIC 6126 NAVAJO WHITE\" \u2192 received",
+        "userId": "user_1775682831969",
+        "userName": "Alonso Gastelum",
+        "userRole": "manager"
+      },
+      {
+        "ts": "2026-12-16T13:04:01.909Z",
+        "action": "request",
+        "detail": "Request req_1797358896543 updated to \"completed\"",
+        "userId": "user_1775682831969",
+        "userName": "Alonso Gastelum",
+        "userRole": "manager"
+      },
+      {
         "ts": "2026-12-15T18:28:53.895Z",
         "action": "request",
         "detail": "Request req_1797358896543 updated to \"order_placed\"",
@@ -8664,38 +8696,6 @@
         "userId": "user_1775682831969",
         "userName": "Alonso Gastelum",
         "userRole": "manager"
-      },
-      {
-        "ts": "2026-06-06T13:53:25.370Z",
-        "action": "edit",
-        "detail": "Edited B0CRB689H7 \u2014 1\" FOAM PAINT BRUSH | Changes: Unit Cost:  \u2192 .18",
-        "userId": "user_1775682831969",
-        "userName": "Alonso Gastelum",
-        "userRole": "manager"
-      },
-      {
-        "ts": "2026-06-05T22:13:30.592Z",
-        "action": "edit",
-        "detail": "Edited 226918 \u2014 5/8 IN. X 20 FT. POLYURETHANE CAULK SAVER | Changes: On Hand: 0 \u2192 6 (+6)",
-        "userId": "user_1775682831969",
-        "userName": "Alonso Gastelum",
-        "userRole": "manager"
-      },
-      {
-        "ts": "2026-06-05T22:13:19.845Z",
-        "action": "edit",
-        "detail": "Edited 100159362 \u2014 1/2 IN. X 20 FT. GREY POLY FOAM CAULK SAVER",
-        "userId": "user_1775682831969",
-        "userName": "Alonso Gastelum",
-        "userRole": "manager"
-      },
-      {
-        "ts": "2026-06-05T21:43:30.173Z",
-        "action": "edit",
-        "detail": "Edited 3M 7448 \u2014 GENERAL PURPOSE PAD-GRAY | Changes: On Hand: 15 \u2192 7 (-8)",
-        "userId": "user_1775682831969",
-        "userName": "Alonso Gastelum",
-        "userRole": "manager"
       }
     ],
     "itemRequests": [
@@ -8714,6 +8714,7 @@
             "vendor": "SHERWIN WILLIAMS",
             "category": "PAINT",
             "isCustom": true,
+            "itemStatus": "received",
             "description": "SUPER PAINT ACRYLIC 6126 NAVAJO WHITE",
             "requiredCerts": [
               "Certifications Required"
@@ -8722,9 +8723,9 @@
         ],
         "jobNo": "EHMCKE SHEET METAL S.O. 66433",
         "notes": "",
-        "status": "order_placed",
+        "status": "completed",
         "poNumber": "26-2347",
-        "updatedAt": "2026-12-15T18:28:53.895Z",
+        "updatedAt": "2026-12-16T13:04:12.378Z",
         "jobDropped": true,
         "submittedAt": "2026-12-15T18:21:36.543Z",
         "submittedBy": "Connie Torres",
@@ -8739,13 +8740,23 @@
             "at": "2026-12-15T18:28:53.895Z",
             "by": "Alonso Gastelum",
             "status": "order_placed"
+          },
+          {
+            "at": "2026-12-16T13:04:01.909Z",
+            "by": "Alonso Gastelum",
+            "status": "completed"
+          },
+          {
+            "at": "2026-12-16T13:04:12.378Z",
+            "by": "Alonso Gastelum",
+            "status": "completed"
           }
         ],
         "submittedById": "user_connie",
         "submittedByName": "Connie Torres",
-        "purchaserActionAt": "2026-12-15T18:28:53.895Z",
+        "purchaserActionAt": "2026-12-16T13:04:12.378Z",
         "purchaserActionBy": "Alonso Gastelum",
-        "purchaserActionStatus": "order_placed"
+        "purchaserActionStatus": "received"
       },
       {
         "id": "req_1797262284089",
@@ -8978,7 +8989,9 @@
         ],
         "jobNo": "MAVERICKS Est 28362",
         "notes": "",
-        "status": "pending",
+        "status": "order_placed",
+        "poNumber": "26-2355",
+        "updatedAt": "2026-12-16T13:41:04.492Z",
         "jobDropped": false,
         "submittedAt": "2026-12-11T00:02:45.399Z",
         "submittedBy": "Esmeralda Johnson",
@@ -8988,10 +9001,18 @@
             "at": "2026-12-11T00:02:45.399Z",
             "by": "Esmeralda Johnson",
             "status": "pending"
+          },
+          {
+            "at": "2026-12-16T13:41:04.492Z",
+            "by": "Alonso Gastelum",
+            "status": "order_placed"
           }
         ],
         "submittedById": "user_1777919839638",
-        "submittedByName": "Esmeralda Johnson"
+        "submittedByName": "Esmeralda Johnson",
+        "purchaserActionAt": "2026-12-16T13:41:04.492Z",
+        "purchaserActionBy": "Alonso Gastelum",
+        "purchaserActionStatus": "order_placed"
       },
       {
         "id": "req_1796420523625",
@@ -17312,9 +17333,9 @@
         ],
         "jobNo": "BRAX CVWD SO 66403",
         "notes": "TINT TO TNEMEC BIEGE 1255",
-        "status": "order_placed",
+        "status": "completed",
         "poNumber": "26-2322",
-        "updatedAt": "2026-12-09T15:26:06.439Z",
+        "updatedAt": "2026-12-16T13:29:38.377Z",
         "jobDropped": false,
         "submittedAt": "2026-12-09T14:23:29.652Z",
         "submittedBy": "Mike Cantwell",
@@ -17329,13 +17350,18 @@
             "at": "2026-12-09T15:26:06.439Z",
             "by": "Alonso Gastelum",
             "status": "order_placed"
+          },
+          {
+            "at": "2026-12-16T13:29:38.377Z",
+            "by": "Alonso Gastelum",
+            "status": "completed"
           }
         ],
         "submittedById": "user_1777919879335",
         "submittedByName": "Mike Cantwell",
-        "purchaserActionAt": "2026-12-09T15:26:06.439Z",
+        "purchaserActionAt": "2026-12-16T13:29:38.377Z",
         "purchaserActionBy": "Alonso Gastelum",
-        "purchaserActionStatus": "order_placed"
+        "purchaserActionStatus": "completed"
       },
       {
         "id": "req_1797014186141",
